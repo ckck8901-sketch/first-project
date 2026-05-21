@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">GPS 追蹤</string>
+    <string name="map">地圖</string>
+    <string name="history">歷史</string>
+</resources>

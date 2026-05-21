@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/mapFragment">
+
+    <fragment
+        android:id="@+id/mapFragment"
+        android:name="com.example.gpstracker.ui.MapFragment"
+        android:label="地圖"
+        tools:layout="@layout/fragment_map">
+        <argument
+            android:name="trackId"
+            android:defaultValue="-1"
+            app:argType="long" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/trackListFragment"
+        android:name="com.example.gpstracker.ui.TrackListFragment"
+        android:label="歷史"
+        tools:layout="@layout/fragment_track_list">
+        <action
+            android:id="@+id/action_trackListFragment_to_mapFragment"
+            app:destination="@id/mapFragment" />
+    </fragment>
+
+</navigation>
